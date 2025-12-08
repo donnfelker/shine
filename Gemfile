@@ -8,7 +8,7 @@ gem 'cli-ui', '~> 2.4.0'
 gem "ruby_llm", "~> 1.8"
 
 # Secrets
-gem "dotenv", "~> 3.1"
+gem "dotenv", "~> 3.2"
 
 
 group :test do
