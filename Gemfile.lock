@@ -24,7 +24,8 @@ GEM
     logger (1.7.0)
     marcel (1.1.0)
     metaclass (0.0.4)
-    minitest (5.25.5)
+    minitest (6.0.1)
+      prism (~> 1.5)
     minitest-reporters (1.7.1)
       ansi
       builder
@@ -35,6 +36,7 @@ GEM
     multipart-post (2.4.1)
     net-http (0.6.0)
       uri
+    prism (1.7.0)
     reline (0.6.1)
       io-console (~> 0.5)
     ruby-progressbar (1.13.0)
